@@ -1,0 +1,396 @@
+{
+  "project": "第七日来电",
+  "status": "asset_v1_generated_and_approved",
+  "artDirection": "docs/art-direction.md",
+  "promptDoc": "docs/visual-asset-prompts.md",
+  "manifestDoc": "docs/asset-manifest.md",
+  "checklist": "docs/image-generation-checklist.md",
+  "batches": [
+    {
+      "id": "batch-01",
+      "name": "原型必需",
+      "assets": [
+        {
+          "id": "BG-001",
+          "type": "background",
+          "name": "雾汐镇车站",
+          "target": "assets/images/bg/bg_001_station_morning.png",
+          "promptSection": "BG-001：雾汐镇车站",
+          "status": "approved"
+        },
+        {
+          "id": "BG-002",
+          "type": "background",
+          "name": "电话亭白天",
+          "target": "assets/images/bg/bg_002_phone_booth_day.png",
+          "promptSection": "BG-002：电话亭白天",
+          "status": "approved"
+        },
+        {
+          "id": "BG-003",
+          "type": "background",
+          "name": "电话亭雨夜",
+          "target": "assets/images/bg/bg_003_phone_booth_night_rain.png",
+          "promptSection": "BG-003：电话亭雨夜",
+          "status": "approved"
+        },
+        {
+          "id": "BG-005",
+          "type": "background",
+          "name": "父亲旧居",
+          "target": "assets/images/bg/bg_005_father_house_dusk.png",
+          "promptSection": "BG-005：父亲旧居",
+          "status": "approved"
+        },
+        {
+          "id": "BG-007",
+          "type": "background",
+          "name": "旧疗养院外观",
+          "target": "assets/images/bg/bg_007_sanatorium_exterior.png",
+          "promptSection": "BG-007：旧疗养院外观",
+          "status": "approved"
+        },
+        {
+          "id": "BG-008",
+          "type": "background",
+          "name": "旧电话局外观",
+          "target": "assets/images/bg/bg_008_telephone_exchange.png",
+          "promptSection": "BG-008：旧电话局外观",
+          "status": "approved"
+        },
+        {
+          "id": "BG-009",
+          "type": "background",
+          "name": "资料室走廊",
+          "target": "assets/images/bg/bg_009_archive_corridor_night.png",
+          "promptSection": "BG-009：资料室走廊",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-SZ-001",
+          "type": "character",
+          "name": "沈栀常态",
+          "target": "assets/images/characters/shenzhi/normal.png",
+          "promptSection": "5.2 沈栀",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-QX-001",
+          "type": "character",
+          "name": "秦雪声常态",
+          "target": "assets/images/characters/qin_xuesheng/normal.png",
+          "promptSection": "5.3 秦雪声",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-LWZ-001",
+          "type": "character",
+          "name": "林晚照残影",
+          "target": "assets/images/characters/lin_wanzhao/echo.png",
+          "promptSection": "5.7 林晚照 / 苏晚",
+          "status": "approved"
+        },
+        {
+          "id": "CG-001",
+          "type": "cg",
+          "name": "雨夜电话亭倒影",
+          "target": "assets/images/cg/cg_001_phone_booth_reflection.png",
+          "promptSection": "CG-001：雨夜电话亭倒影",
+          "status": "approved"
+        },
+        {
+          "id": "CG-008",
+          "type": "cg",
+          "name": "23:59 轮回",
+          "target": "assets/images/cg/cg_008_loop_2359.png",
+          "promptSection": "CG-008：23:59 轮回",
+          "status": "approved"
+        },
+        {
+          "id": "PROP-001",
+          "type": "prop",
+          "name": "父亲残页",
+          "target": "assets/images/props/prop_001_father_note.png",
+          "promptSection": "PROP-001：父亲残页",
+          "status": "approved"
+        },
+        {
+          "id": "PROP-002",
+          "type": "prop",
+          "name": "旧照片",
+          "target": "assets/images/props/prop_002_old_photo.png",
+          "promptSection": "PROP-002：旧照片",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "batch-02",
+      "name": "第一周目完整体验",
+      "assets": [
+        {
+          "id": "BG-004",
+          "type": "background",
+          "name": "旅馆前台",
+          "target": "assets/images/bg/bg_004_inn_reception.png",
+          "promptSection": "BG-004：旅馆前台",
+          "status": "approved"
+        },
+        {
+          "id": "BG-006",
+          "type": "background",
+          "name": "镇公所公告栏",
+          "target": "assets/images/bg/bg_006_town_office_notice.png",
+          "promptSection": "BG-006：镇公所公告栏",
+          "status": "approved"
+        },
+        {
+          "id": "BG-010",
+          "type": "background",
+          "name": "资料室内部",
+          "target": "assets/images/bg/bg_010_archive_room.png",
+          "promptSection": "BG-010：资料室内部",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-GHR-001",
+          "type": "character",
+          "name": "顾怀仁常态",
+          "target": "assets/images/characters/gu_huairen/normal.png",
+          "promptSection": "5.6 顾怀仁",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-GHR-002",
+          "type": "character",
+          "name": "顾怀仁疲惫",
+          "target": "assets/images/characters/gu_huairen/tired.png",
+          "promptSection": "5.6 顾怀仁",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-HYS-001",
+          "type": "character",
+          "name": "贺云深常态",
+          "target": "assets/images/characters/he_yunshen/normal.png",
+          "promptSection": "5.5 贺云深",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-HYS-002",
+          "type": "character",
+          "name": "贺云深愤怒",
+          "target": "assets/images/characters/he_yunshen/angry.png",
+          "promptSection": "5.5 贺云深",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-LMZ-001",
+          "type": "character",
+          "name": "陆鸣舟常态",
+          "target": "assets/images/characters/lu_mingzhou/normal.png",
+          "promptSection": "5.4 陆鸣舟",
+          "status": "approved"
+        },
+        {
+          "id": "CG-003",
+          "type": "cg",
+          "name": "父亲旧居残页",
+          "target": "assets/images/cg/cg_003_father_note_scene.png",
+          "promptSection": "CG-003：父亲旧居残页",
+          "status": "approved"
+        },
+        {
+          "id": "CG-007",
+          "type": "cg",
+          "name": "顾怀仁密室现场",
+          "target": "assets/images/cg/cg_007_locked_room_scene.png",
+          "promptSection": "CG-007：顾怀仁密室现场",
+          "status": "approved"
+        },
+        {
+          "id": "UI-001",
+          "type": "ui",
+          "name": "电话拨盘界面",
+          "target": "assets/images/ui/ui_001_phone_dial.png",
+          "promptSection": "UI-001：电话拨盘界面背景",
+          "status": "approved"
+        },
+        {
+          "id": "UI-002",
+          "type": "ui",
+          "name": "电话波形界面",
+          "target": "assets/images/ui/ui_002_call_waveform.png",
+          "promptSection": "UI-002：电话波形界面",
+          "status": "approved"
+        },
+        {
+          "id": "UI-003",
+          "type": "ui",
+          "name": "线索笔记界面",
+          "target": "assets/images/ui/ui_003_clue_notebook.png",
+          "promptSection": "UI-003：线索笔记界面背景",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "batch-03",
+      "name": "梦幻与终局",
+      "assets": [
+        {
+          "id": "CG-004",
+          "type": "cg",
+          "name": "秦雪声双年龄重叠",
+          "target": "assets/images/cg/cg_004_qin_double_age.png",
+          "promptSection": "CG-004：年轻与老年秦雪声重叠",
+          "status": "approved"
+        },
+        {
+          "id": "CG-005",
+          "type": "cg",
+          "name": "林晚照第一次接通",
+          "target": "assets/images/cg/cg_005_lin_first_call.png",
+          "promptSection": "CG-005：林晚照第一次接通",
+          "status": "approved"
+        },
+        {
+          "id": "CG-009",
+          "type": "cg",
+          "name": "现实白光破口",
+          "target": "assets/images/cg/cg_009_reality_breach.png",
+          "promptSection": "CG-009：现实白光破口",
+          "status": "approved"
+        },
+        {
+          "id": "CG-010",
+          "type": "cg",
+          "name": "真结局雨停",
+          "target": "assets/images/cg/cg_010_true_ending_after_rain.png",
+          "promptSection": "CG-010：真结局雨停",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-SZ-002",
+          "type": "character",
+          "name": "沈栀调查",
+          "target": "assets/images/characters/shenzhi/investigate.png",
+          "promptSection": "5.2 沈栀",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-SZ-003",
+          "type": "character",
+          "name": "沈栀担忧",
+          "target": "assets/images/characters/shenzhi/worried.png",
+          "promptSection": "5.2 沈栀",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-QX-002",
+          "type": "character",
+          "name": "秦雪声紧张",
+          "target": "assets/images/characters/qin_xuesheng/tense.png",
+          "promptSection": "5.3 秦雪声",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-QX-003",
+          "type": "character",
+          "name": "秦雪声压迫",
+          "target": "assets/images/characters/qin_xuesheng/cold.png",
+          "promptSection": "5.3 秦雪声",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-LWZ-002",
+          "type": "character",
+          "name": "林晚照警惕",
+          "target": "assets/images/characters/lin_wanzhao/wary.png",
+          "promptSection": "5.7 林晚照 / 苏晚",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-LWZ-003",
+          "type": "character",
+          "name": "林晚照释然",
+          "target": "assets/images/characters/lin_wanzhao/relieved.png",
+          "promptSection": "5.7 林晚照 / 苏晚",
+          "status": "approved"
+        },
+        {
+          "id": "CHAR-XMY-001",
+          "type": "character",
+          "name": "许明远残影",
+          "target": "assets/images/characters/xu_mingyuan/echo.png",
+          "promptSection": "5.8 许明远",
+          "status": "approved"
+        },
+        {
+          "id": "PROP-003",
+          "type": "prop",
+          "name": "匿名纸条",
+          "target": "assets/images/props/prop_003_anonymous_note.png",
+          "promptSection": "PROP-003：匿名纸条",
+          "status": "approved"
+        },
+        {
+          "id": "PROP-004",
+          "type": "prop",
+          "name": "旧电话卡",
+          "target": "assets/images/props/prop_004_old_phone_card.png",
+          "promptSection": "PROP-004：旧电话卡",
+          "status": "approved"
+        },
+        {
+          "id": "PROP-005",
+          "type": "prop",
+          "name": "病历夹层纸条",
+          "target": "assets/images/props/prop_005_medical_note.png",
+          "promptSection": "PROP-005：病历夹层纸条",
+          "status": "approved"
+        },
+        {
+          "id": "PROP-006",
+          "type": "prop",
+          "name": "旧线路图",
+          "target": "assets/images/props/prop_006_line_map.png",
+          "promptSection": "PROP-006：旧线路图",
+          "status": "approved"
+        },
+        {
+          "id": "PROP-007",
+          "type": "prop",
+          "name": "钥匙与病历袋",
+          "target": "assets/images/props/prop_007_key_envelope.png",
+          "promptSection": "PROP-007：资料室钥匙与病历袋",
+          "status": "approved"
+        },
+        {
+          "id": "PROP-008",
+          "type": "prop",
+          "name": "茶杯与药盒",
+          "target": "assets/images/props/prop_008_teacup_medicine.png",
+          "promptSection": "PROP-008：顾怀仁茶杯与药盒",
+          "status": "approved"
+        },
+        {
+          "id": "FX-001",
+          "type": "fx",
+          "name": "玻璃白光反射",
+          "target": "assets/images/fx/fx_001_glass_white_reflection.png",
+          "promptSection": "FX-001：玻璃白光反射",
+          "status": "approved"
+        },
+        {
+          "id": "FX-002",
+          "type": "fx",
+          "name": "旧年代街景残影",
+          "target": "assets/images/fx/fx_002_old_town_echo.png",
+          "promptSection": "FX-002：旧年代街景残影",
+          "status": "approved"
+        }
+      ]
+    }
+  ]
+}

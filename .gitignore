@@ -1,0 +1,28 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+dist/
+.venv/
+.cache/
+.tools/
+.agents/
+.codex/
+.DS_Store
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Generated image outputs can be large. Keep selected final assets intentionally,
+# but avoid committing raw provider responses and temporary files.
+assets/source/*
+!assets/source/.gitkeep
+!assets/source/README.md
+assets/tmp/*
+!assets/tmp/.gitkeep
+!assets/tmp/README.md
+*.request.json
+*.response.json
+
+tmp/uv/
